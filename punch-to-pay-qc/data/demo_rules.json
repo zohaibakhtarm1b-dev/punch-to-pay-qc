@@ -1,0 +1,10 @@
+{
+  "name": "DEMO rules - illustrative values, not statutory rates",
+  "year": 2026,
+  "weekly_overtime_threshold": "40",
+  "overtime_multiplier": "1.5",
+  "contributions": [
+    { "code": "DEMO_PENSION", "rate": "0.05", "annual_max": "4000.00" },
+    { "code": "DEMO_INSURANCE", "rate": "0.01", "annual_max": "800.00" }
+  ]
+}
